@@ -2,8 +2,8 @@
 
 
 # Hello, I'm Sadikur Sadik.
-Backend web developer from Dhaka, Bangladesh. I have vast experience in PHP, Laravel, WordPress and MySQL. Using PHP as primary backend language since 2016. I have bit experience in Data Engineering, Web Scrapping, Python scripting.
-Currently, working as a **Software Engineer** in **[weDevs](https://wedevs.com/about/team)** ([Dokan](https://wordpress.org/plugins/dokan-lite/) WordPress plugin).
+Backend web developer from Dhaka, Bangladesh. I have vast experience in PHP, Laravel, JavaScript and MySQL. Using PHP as primary backend language since 2016. I have bit experience in Data Engineering, Web Scrapping, Python scripting.
+Currently, working as a **Senior Software Engineer**).
 
 ## Connect with me
 
